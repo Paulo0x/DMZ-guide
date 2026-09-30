@@ -1,3 +1,5 @@
+> **Note :** support de cours réalisé par Yannick Kuhn, formateur à l'École O'clock. Je le conserve ici comme référence, et parce qu'il peut servir à d'autres apprenants.
+
 # DMZ, Pare-feu & NAT avec pfSense sur Proxmox
 
 Mise en place d'une zone DMZ isolée avec un serveur web, règles de pare-feu et redirection de port NAT.
